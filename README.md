@@ -1,4 +1,4 @@
-## Unoffical fabric port of CreateFluidLogistics,for Create-fly (Working In Progress)
+## Unoffical fabric port of CreateFluidLogistics,for Create-fly (working in progress)
 
 
 <div align="center"><img width="512" height="153" alt="CREATE_FLUID_LOGISTICS" src="https://github.com/user-attachments/assets/73cad5d9-aa45-43ab-bd3e-a228aaa718ba" /></div>
